@@ -7,6 +7,10 @@ DE Lab Connect is an educational circuit simulator for exploring how Boolean exp
 - **[Launch the interactive browser edition](https://anmolkhadka797.github.io/de-lab-connect/)** — no account, installation, backend, or paid services needed.
 - **[Download the original macOS app (v1.3)](https://github.com/Anmolkhadka797/de-lab-connect/releases/tag/mac-v1.3)** — Apple silicon, macOS 13 or later; see compatibility notes below.
 
+![DE Lab Connect browser workbench showing live logic gates, input switches and truth-table verification](docs/screenshots/workbench-desktop.png)
+
+[View the verified mobile layout](docs/screenshots/workbench-mobile.png)
+
 ## Editions
 
 | Edition | Implementation | Availability |
