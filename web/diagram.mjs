@@ -41,7 +41,7 @@ function makeShape(g,node,on) {
     drawText(g,`${node.name} · OUTPUT`,0,44,{'font-size':10,fill:on?HIGH:'#a8b9c9','font-weight':700});return;
   }
   const op=node.name;
-  if(op==='NOT') {g.append(el('path',{d:'M -38 -26 L 32 0 L -38 26 Z',...common}));}
+  if(op==='NOT') {g.append(el('path',{d:'M -38 -26 L 36.5 0 L -38 26 Z',...common}));}
   else if(op==='AND'||op==='NAND') {g.append(el('path',{d:'M -38 -27 H 3 A 35 27 0 0 1 3 27 H -38 Z',...common}));}
   else {g.append(el('path',{d:'M -39 -27 Q -21 0 -39 27 Q 12 31 38 0 Q 12 -31 -39 -27 Z',...common})); if(op==='XOR'||op==='XNOR')g.append(el('path',{d:'M -47 -27 Q -29 0 -47 27',fill:'none',stroke:on?HIGH:LOW,'stroke-width':2.2}));}
   if(['NOT','NAND','NOR','XNOR'].includes(op)) g.append(el('circle',{cx:41.5,cy:0,r:5,fill:DARK,stroke:on?HIGH:LOW,'stroke-width':2.2}));
